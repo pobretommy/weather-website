@@ -1,33 +1,15 @@
 {
-<<<<<<< HEAD
   "name": "weather-app",
   "version": "1.0.0",
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
-=======
-  "name": "web-server",
-  "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "start": "node src/app.js",
-    "dev": "nodemon src/app.js -e js,hbs"
->>>>>>> c0110d7d02634662d4ec0ae04f306b09ad3c0553
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "dependencies": {
-<<<<<<< HEAD
     "request": "^2.88.0"
-=======
-    "express": "^4.16.4",
-    "hbs": "^4.4.0",
-    "request": "^2.88.0"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.14"
->>>>>>> c0110d7d02634662d4ec0ae04f306b09ad3c0553
   }
 }
